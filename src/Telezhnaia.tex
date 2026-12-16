@@ -1,7 +1,4 @@
 \documentclass[11pt]{res} % default is 10 pt
-%\usepackage{helvetica} % uses helvetica postscript font (download helvetica.sty)
-%\usepackage{newcent}   % uses new century schoolbook postscript font 
-%\setlength{\textheight}{9.5in} % increase text height to fit resume on 1 page
 \newsectionwidth{0pt}  % So the text is not indented under section headings
 
 \usepackage{color}
@@ -28,102 +25,100 @@
 \hyphenpenalty=10000
 \hbadness=10000
 
+\usepackage[top=0.4in, bottom=0.4in, left=0.5in, right=1in]{geometry} % tighten page margins
+\setlength{\sectionskip}{6pt}      % default is usually 12pt (\bigskip)
+
+
 \begin{document}
 
-    \name{\Huge Olga Telezhnaia\\[20pt]} % the \\[12pt] adds a blank line after name
+\noindent
+\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+  {\huge \bfseries Olga Telezhnaia} & December 2026 $\cdot$ Porto, Portugal \\
+\end{tabular*}
 
-    \address{July 2025 \\ Porto, Portugal}
-
-    \address{\href{mailto:olyatelezhnaya@gmail.com}{olyatelezhnaya@gmail.com} \\
-    \href{https://github.com/telezhnaya}{github.com/telezhnaya} \\
-    \href{https://www.linkedin.com/in/telezhnaya/}{linkedin.com/in/telezhnaya}
-    }
+\noindent
+\begin{minipage}[t]{0.64\textwidth}
+  DevRel \& Tech Lead with 10+ years of experience building developer ecosystems, distributed systems, and open-source tools.
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.33\textwidth}
+  \raggedleft
+  \href{mailto:olyatelezhnaya@gmail.com}{olyatelezhnaya@gmail.com} \\
+  \href{https://github.com/telezhnaya}{github.com/telezhnaya} \\
+  \href{https://www.linkedin.com/in/telezhnaya/}{linkedin.com/in/telezhnaya}
+\end{minipage}
 
     \begin{resume}
 %\makebox[\linewidth]{\rule{\textwidth}{0.4pt}}
 
-% \section{\uppercase{Education}} 
-% \begin{spacing}{0.3}
-% \textcolor[RGB]{220,220,220}{\rule{\linewidth}{0.4pt}} 
-% \end{spacing}
-% \noindent \textbf{Master of Computer Science}, ITMO University (2019 – 2021) \\
-% \noindent \textbf{Bachelor of Computer Science}, Saint-Petersburg Polytechnic University (2012 – 2016) \\
-%     GPA $4.8/5.0$ \\
-% \noindent \textbf{\href{https://compscicenter.ru/about/}{Computer Science Center}}, \href{https://compscicenter.ru/users/801/}{Software Engineering specialization} (2014 – 2016)
-% \begin{tabular}{ll}
-% \textbf{Master of Computer Science} (2019 – 2021) & \textbf{\href{https://compscicenter.ru/about/}{Computer Science Center}} (2014 – 2016) \\ 
-% ITMO University & \href{https://compscicenter.ru/users/801/}{Software Engineering specialization} \\  
-% \textbf{Bachelor of Computer Science} (2012 – 2016) & \\ 
-% Saint-Petersburg Polytechnic University & \\
-% GPA $4.8/5.0$
-% \end{tabular}
-% \noindent \textbf{ITMO University} \\
-% Master of Computer Science (2019 – 2021) \\
-% \noindent \textbf{Peter the Great Saint-Petersburg Polytechnic University} \\
-% Bachelor of Computer Science (2012 – 2016) \\
-% GPA $4.8/5.0$ \\
-% \textbf{\href{https://compscicenter.ru/about/}{Computer Science Center}} \\
-% \href{https://compscicenter.ru/users/801/}{Software Engineering specialization} (2014 – 2016) \\
-%\textbf{Courses passed:} Algorithms and Data Structures (in 2 parts) $\cdot$ Fundamentals of Discrete Mathematics $\cdot$ Computer Architecture and OS $\cdot$ C++ (in 2 parts) $\cdot$ Image Analysis (in 2 parts) $\cdot$ Python $\cdot$ Parallel Programming $\cdot$ Android Development $\cdot$ Machine Learning (Course of Moscow Data Analysis School) \\ \\ 
-%\noindent \textbf{MOOCs:} \href{https://stepik.org/certificate/c97c48eb77cd3edbf2b4cb8d1624930ffe87cb7c.pdf}{Algorithms and Data Structures} $\cdot$ \href{https://www.coursera.org/learn/machine-learning}{Machine Learning by Andrew Ng, Stanford} $\cdot$ \href{https://www.coursera.org/learn/matematika-dlya-vseh}{Mathematics for everyone by Aleksey Savvateev}
-
-        \section{\uppercase{Working Experience} (9 years total)}
-% 0.5y of internships + 1.5y at Microsoft + 1y at Security Code + 1.5y at JetBrains + 2y at Near
+        \section{\uppercase{Work Experience}}
         \begin{spacing}{0.3}
             \textcolor[RGB]{220,220,220}{\rule{\linewidth}{0.4pt}}
         \end{spacing}
-
-         \begin{tabular}{ll}
-            Mar 2021 -- Jan 2025 \qquad & \textbf{\href{https://near.org}{Tech Lead \& DevRel at NEAR}}, Rust, Python, SQL, Postgres \\
-        \end{tabular}
+        
+        \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} lr}
+            \textbf{\href{https://www.rialo.io}{DevRel at Rialo}} & Oct 2025 -- Feb 2026 \\
+        \end{tabular*}
 
         \begin{itemize} \itemsep -2pt
-            \item Served as Technical Lead for the State Sync Team
-            \item Defined NEP standards (NEAR’s counterpart to ERC) for FTs, NFTs
-            \item Designed the DB solution to fit into 1000x data growth
-            \item Cut storage use by 40\% and raised data accuracy by switching formats
-            \item Built Developer Relations pipelines (creating the community, managing offline and online events, organizing tech support)
-            \item Partnered with Finance to collect and analyze key financial data
+            \item Built developer documentation from scratch (external use-case guides + scalable internal knowledge base);
+            \item Launched internal knowledge-sharing sessions and mentored team members on running them;
+            \item Defined community guidelines and mapped technical ownership across the team;
+            \item Designed the DevRel function and integrated it into core engineering workflows.
         \end{itemize}
 
-        \begin{tabular}{ll}
-            Aug 2019 -- Feb 2021 \quad & \textbf{\href{https://github.com/JetBrains/educational-plugin}{Software Engineer at JetBrains}}, Educational Plugin \\
-            & Kotlin, Java, git \\
-        \end{tabular}
+         \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} lr}
+            \textbf{\href{https://near.org}{Tech Lead \& DevRel at NEAR}} & Mar 2021 -- Jan 2025 \\
+            Rust, Python, SQL, Postgres \\
+        \end{tabular*}
 
         \begin{itemize} \itemsep -2pt
-            \item Made debugging process smoother for learners, maintained checker subsystem;
+            \item Served as Technical Lead for the State Sync Team;
+            \item Architected a database solution to scale for 1000x data growth;
+            \item Cut storage use by 40\% and raised data accuracy by switching formats;
+            \item Defined NEP standards (NEAR’s counterpart to ERC) for FTs, NFTs;
+            \item Led annual multi-week external pre-release hackathons (bounties, test suites, docs, troubleshooting), uncovering critical vulnerabilities before mainnet launches;
+            \item Built Developer Relations pipelines (creating the community, managing offline and online events, organizing tech support);
+            \item Partnered with Finance to collect and analyze key financial data.
+        \end{itemize}
+
+        \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} lr}
+            \textbf{\href{https://github.com/JetBrains/educational-plugin}{Software Engineer at JetBrains}}, Educational Plugin & Aug 2019 -- Feb 2021 \\
+            Kotlin, Java, git \\
+        \end{tabular*}
+
+        \begin{itemize} \itemsep -2pt
+            \item Streamlined the debugging process for learners and maintained the checker subsystem;
             \item Improved integration with \href{https://stepik.org/}{Stepik}, \href{https://hyperskill.org}{JetBrains Academy} and \href{http://codeforces.com}{Codeforces};
-            \item Added support of Go language courses.
+            \item Added support for Go language courses.
         \end{itemize}
 
 %   \item {\textbf{Senior SWE at Security Code}} (Python, PostgreSQL, SQLAlchemy, Marshmallow)~--- Developed backend for web client of security tool. Sped up transport component between core and Python backend by up to 200\% by replacing a self-written component with GRPC. Improved data validation component by using OpenAPI. (Sep 2018 – Aug 2019)
 
-        \begin{tabular}{ll}
-            Feb 2017 -- Sep 2018 \quad & {\textbf{Technology Evangelist at Microsoft}} \\
-            & C\#, ML, Linux, Azure \\
-        \end{tabular}
+         \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} lr}
+            {\textbf{Technology Evangelist at Microsoft}} & Feb 2017 -- Sep 2018 \\
+                C\#, ML, Linux, Azure \\
+        \end{tabular*}
 
         \begin{itemize} \itemsep -2pt
-            \item Promoted Linux on Azure by creating apps and coding demos for Sales department;
-            \item Contributed to product development teams and shared the knowledge at conferences.
+            \item Promoted Linux on Azure by creating apps and coding demos for the Sales department;
+            \item Contributed to product development teams and shared knowledge at conferences.
         \end{itemize}
 
 %   \item {\textbf{SWE intern at Yandex}} (C++, Python, MapReduce, Bash, svn, regex)~--- Improved quality of search by geographical objects with help of linguistic features of Russian language. Added support for cardinal directions in queries. (Summer 2016)
 %   \item \textbf{\href{https://github.com/ignatov/intellij-erlang/commits?author=telezhnaya}{SWE intern at JetBrains}} (Java, JUnit, Erlang, git)~--- Developed IntelliJ plugin for Erlang programming language. Created multiple inspections, autocompleting, links resolution requested by users. (Summer 2015)
         % See full list of my working experience on my \href{https://www.linkedin.com/in/telezhnaya/}{Linkedin profile}.
-
+\vspace{8pt}
 
         \section{\uppercase{Personal Projects}}
         \begin{spacing}{0.3}
             \textcolor[RGB]{220,220,220}{\rule{\linewidth}{0.4pt}}
         \end{spacing}
-        \textbf{\href{https://github.com/telezhnaya/about/blob/master/My_social_impact.md}{Social activity}}~--- I was the organizer \href{https://djangogirls.org/stpetersburg/}{Django Girls}, \href{https://spb.pyladies.com/}{PyLadies}, \href{https://www.womentechmakers.com}{Google WTM} and \href{https://women-in-tech.org}{Women in Tech}, \href{https://dmkpress.com/catalog/computer/}{STEM book reviewer} and \href{https://www.youtube.com/programming_together/}{YouTube creator}. See more details \href{https://github.com/telezhnaya/about/blob/master/My_social_impact.md}{at the link}.\\
-        \textbf{\href{https://github.com/git/git/commits?author=telezhnaya}{Contributions to Git}} (C, Shell, Git)~--- Optimized formatting system of Git (up to 3 times faster), increased functionality of cat-file, for-each-ref, ls-remote etc, unified codebase, decreased memory leaks. I was also the mentor in \href{https://summerofcode.withgoogle.com/}{GSoC in summer 2019}, my student worked on \href{https://summerofcode.withgoogle.com/projects/\#6477677521797120}{the parallelization of git grep}.\\
-        \textbf{\href{https://github.com/telezhnaya/linux}{Scheduler in Linux Kernel}} (Linux, C, Git)~--- Created the prototype of block IO scheduler for groups of disks. It allows giving priority manually to one group of disks for read/write processes at high load points.\\
-
-% https://www.meetup.com/gdgspb/events/262205253/
-
+        \textbf{\href{https://github.com/telezhnaya/about/blob/master/My_social_impact.md}{Social activity}}~--- Tech meetup organizer (\href{https://djangogirls.org/stpetersburg/}{Django Girls}, \href{https://spb.pyladies.com/}{PyLadies}, \href{https://www.womentechmakers.com}{Google WTM}, \href{https://women-in-tech.org}{Women in Tech}), \href{https://dmkpress.com/catalog/computer/}{STEM book reviewer}, and \href{https://www.youtube.com/programming_together/}{YouTube creator}. \href{https://github.com/telezhnaya/about/blob/master/My_social_impact.md}{Details here}. 
+        \vspace{4pt}
+        \\
+        \textbf{\href{https://github.com/git/git/commits?author=telezhnaya}{Contributions to Git}} (C, Shell, Git)~--- Optimized Git’s formatting system (up to 3x faster), expanded functionality of \texttt{cat-file}, \texttt{for-each-ref}, \texttt{ls-remote}, etc; unified the codebase, and reduced memory leaks. \\
+        \href{https://summerofcode.withgoogle.com/}{Google Summer of Code} mentor (2019): guided a student on parallelizing \texttt{git grep}.
 
         \section{\uppercase{Education}}
         \begin{spacing}{0.3}
@@ -131,11 +126,9 @@
         \end{spacing}
 %\renewcommand{\arraystretch}{1.4}
         \begin{tabular}[t]{l l}
-% 2019 – 2021 & \textbf{Master of Computer Science}, ITMO University \\
-%2012 – 2016 & \makecell[l]{\textbf{Bachelor of Computer Science} \\ Saint-Petersburg Polytechnic University, GPA $4.8/5.0$}
-            2012--2016 & \textbf{Bachelor of Computer Science}, GPA $4.8/5.0$                                                                                                                 \\
-            & Peter the Great Saint-Petersburg Polytechnic University                                                                                                              \\
-            2014--2016 & \makecell[l]{\textbf{\href{https://compscicenter.ru/}{Computer Science Center}}, \href{https://compscicenter.ru/students/801/}{Software Engineering specialization}}
+            2012--2016 & \textbf{Bachelor’s Degree in Computer Science}, GPA $4.8/5.0$ \\
+            & Peter the Great Saint-Petersburg Polytechnic University \\
+            2014--2016 & \makecell[l]{\textbf{\href{https://compscicenter.ru/}{Computer Science Center}}, \href{https://compscicenter.ru/students/307/}{Software Engineering specialization}}
         \end{tabular}
 
         % \section{\uppercase{Skills}}
@@ -143,18 +136,6 @@
         %     \textcolor[RGB]{220,220,220}{\rule{\linewidth}{0.4pt}}
         % \end{spacing}
         % Python $\cdot$ Kotlin $\cdot$ C++ $\cdot$ Git $\cdot$ Algorithms $\cdot$ Data Structures $\cdot$ SQL $\cdot$ Linux $\cdot$ System Programming $\cdot$ Data Analysis $\cdot$ Image Analysis $\cdot$ Linguistics $\cdot$ Conferences (organizer, speaker, listener)
-
-% \section{\uppercase{Social Impact}}
-% \begin{spacing}{0.3}
-% \textcolor[RGB]{220,220,220}{\rule{\linewidth}{0.4pt}}
-% \end{spacing}
-% \textbf{\href{http://djangogirls.org/stpetersburg/}{Django Girls}}~--- Organized 2 events in Saint Petersburg, coached 3 new organizers and nearly 25 mentors, launching first Django Girls workshop in Kazan. Nearly 120 women started their journey in technologies after my workshops.\\ \\
-% \textbf{\href{https://git.github.io/SoC-2019-Ideas/}{GSoC 2019: Mentor in Git}}~--- Created project proposals, selected students. This summer, as active Git contributor, I will mentor one of GSoC students.\\ \\
-% \textbf{\href{https://www.youtube.com/programming_together/}{YouTube Channel}}~--- My videos help to empower other people to get into technologies. I do not have exact numbers, but letters in my public email said that 3 women entered technical University and 2 other women were selected to GSoC/Outreachy internship after watching my videos.\\ \\
-% \textbf{\href{https://dmkpress.com/catalog/computer/}{Books about IT}}~--- Reviewing books about technologies, writing proposals, editing translation, editing code examples so that my colleagues or studens or children (who does not know English still) could enjoy STEM books in Russian from around the world.\\ \\
-% \textbf{Teaching}~--- Teached Math and Programming for more than 5 years.\\ \\
-% \textbf{Other}~--- Took part in Hacktoberfest, MS Hackathon, Google Code Jam to I/O. I always visit as many conferences as I can to share my knowledge and find new friends.
-% \textbf{My biggest passion is} to develop parts of large project. I enjoy my main SWE role, and I am happy to make social impact projects as a hobby.
 
         % \textbf{Languages:} English fluent, Russian native
 
